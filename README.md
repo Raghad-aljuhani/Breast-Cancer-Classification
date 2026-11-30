@@ -1,45 +1,29 @@
-# Spam Email Classifier
+# Breast Cancer Classification Using Machine Learning
 
-DS363 AI course project. A machine learning model that classifies SMS messages as spam or ham (not spam).
+## Project Description
+This project aims to classify breast cancer tumors as benign or malignant using machine learning algorithms.
 
-## Model
+## Dataset
+The Breast Cancer Wisconsin (Diagnostic) dataset was used. It contains 569 samples and 30 numerical features.
 
-Multinomial Naive Bayes, implemented using Python and Scikit-learn. Trained on the SMS Spam Collection dataset (5572 messages, 80/20 train/test split).
+## Machine Learning Models
+- Logistic Regression
+- Random Forest
+- Support Vector Machine (SVM)
+- Neural Network (MLP)
+
+## Project Workflow
+1. Data preprocessing and exploration.
+2. Dataset splitting into training, validation, and testing sets.
+3. Model development and training.
+4. Hyperparameter optimization using GridSearchCV.
+5. Model evaluation and comparison.
 
 ## Files
+- `ds471.ipynb`: Project code and execution results.
+- `tuning_results.csv`: Hyperparameter tuning results.
+- `validation_results.csv`: Validation performance.
+- `test_results.csv`: Final test performance.
 
-- `model.py` - main script (loads, cleans, trains, predicts)
-- `spam.csv` - the SMS Spam Collection dataset
-- `requirements.txt` - Python libraries needed
-- `README.md` - this file
-
-## How to run
-
-1. Install the required libraries:
-
-   ```
-   pip install -r requirements.txt
-   ```
-
-2. Make sure `spam.csv` is in the same folder as `model.py`.
-
-3. Run the script:
-
-   ```
-   python model.py
-   ```
-
-## What the script does
-
-1. Loads `spam.csv` and keeps only the label and message columns.
-2. Converts the labels (ham = 0, spam = 1).
-3. Cleans the text (lowercase, removes punctuation, removes extra spaces).
-4. Turns the text into numeric features using CountVectorizer.
-5. Splits the data into 80% training and 20% testing.
-6. Trains the Multinomial Naive Bayes model.
-7. Predicts the labels of the test messages.
-8. Prints the accuracy and tests the model on 3 sample messages.
-
-## Dataset source
-
-SMS Spam Collection Dataset, available on Kaggle.
+## Tools and Libraries
+Python, Google Colab, Scikit-learn, Pandas, NumPy, Matplotlib, and Seaborn.
