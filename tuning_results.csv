@@ -1,0 +1,5 @@
+Model,Best CV F1,Best Parameters
+SVM,0.9652248881062441,"{'model__C': 0.1, 'model__kernel': 'linear'}"
+Logistic Regression,0.9589883289664591,{'model__C': 0.1}
+Neural Network (MLP),0.9472450901264461,"{'model__alpha': 0.0001, 'model__hidden_layer_sizes': (64, 32), 'model__learning_rate_init': 0.01}"
+Random Forest,0.9277066228790367,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 150}"

@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (malignant),Recall (malignant),F1 (malignant),ROC-AUC
+Neural Network (MLP),1.0,1.0,1.0,1.0,1.0
+Logistic Regression,0.9883720930232558,1.0,0.96875,0.9841269841269841,1.0
+Random Forest,0.9883720930232558,1.0,0.96875,0.9841269841269841,1.0
+SVM,0.9883720930232558,1.0,0.96875,0.9841269841269841,1.0
